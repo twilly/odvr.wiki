@@ -1,13 +1,14 @@
-= odvr =
+# odvr
+
 odvr is a user-space driver for USB-enabled Olympus DVRs that do not support the USB Mass Storage specification. odvr is tested against the VN-960PC, but should support other "VN" Olympus models. See SupportedDevices for a list of known-working devices. 
 
 *Notice*: Testers are always needed! If you own a device with unsupported status, or experience any issue with a device that odrv claims support for, report back success or failure in the issue tracker!
 
-== DEVELOPERS WANTED ==
+# DEVELOPERS WANTED
 
 odvr development has been standing still for some time, mostly due to a lack of time and the death of the main developer's Olympus hardware. Developers and project maintainers are wanted! Reply to Issue #34 if you are interested.
 
-== News ==
+# News
 
 _2009-09-26_: odvr 0.1.5 released. This release includes small fixes, but also includes a raw download option. This is useful for advanced users trying to decode PULCOD files found on VN-xx00PC devices. A full Wine development environment, a DLL file, blood, sweat, and tears may be required!
 
